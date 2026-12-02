@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Ruben Ignacio Bautista
+# Hi, I'm Ruben Ignacio Bautista
 
 ### 💻 Software Development Student | Frontend & Backend
 
